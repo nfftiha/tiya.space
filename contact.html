@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="Let's Stay Connected ♡ — Contact, Email & Social Media Links for Nur Fatiha Binti Mohamad Hassan (Tiya's Little Space).">
+    <title>Contact | Tiya's Little Space</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* =========================================================================
+           TIYA'S LITTLE SPACE — CONTACT PAGE (BOUTIQUE CAFE AWNING EDITORIAL)
+           Palette: STRICTLY Midnight Blue (#050D1A / #0A182E) & Warm Cream (#FBF8F3 / #F3EAD9)
+           ========================================================================= */
+        :root {
+            --midnight-abyss: #050D1A;
+            --midnight-blue: #0A182E;
+            --midnight-card: #102342;
+            --cream-pure: #FBF8F3;
+            --cream-ivory: #F3EAD9;
+            --cream-warm: #DFCFAE;
+            --cream-border: #D5C29E;
+            --pure-white: #FFFFFF;
+            --ink-midnight: #0A182E;
+            --ink-muted: #4C5B70;
+            --hairline-cream: rgba(243, 234, 217, 0.2);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--cream-pure);
+            color: var(--ink-midnight);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.75;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        h1, h2, h3, h4, .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+        /* =========================================================================
+           0. TOP UTILITY BAR & BOUTIQUE NAVIGATION
+           ========================================================================= */
+        .top-utility-strip {
+            background: #030811;
+            border-bottom: 1px solid var(--hairline-cream);
+            padding: 0.45rem 2.4rem;
+        }
+
+        .utility-inner {
+            max-width: 1160px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .clock-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.65rem;
+            letter-spacing: 0.16em;
+            color: var(--cream-ivory);
+            text-transform: uppercase;
+        }
+
+        .clock-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--cream-warm);
+            box-shadow: 0 0 8px var(--cream-warm);
+        }
+
+        .lang-toggle { display: inline-flex; gap: 0.35rem; }
+
+        .lang-toggle button {
+            background: transparent;
+            border: 1px solid var(--hairline-cream);
+            color: var(--cream-ivory);
+            font-size: 0.62rem;
+            letter-spacing: 0.12em;
+            padding: 0.22rem 0.7rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .lang-toggle button.active {
+            background: var(--cream-ivory);
+            color: var(--midnight-abyss);
+            font-weight: 700;
+        }
+
+        .boutique-header {
+            background: var(--midnight-blue);
+            color: var(--cream-pure);
+        }
+
+        .navbar-container {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 1.35rem 2.4rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand-logo {
+            text-decoration: none;
+            display: inline-flex;
+            align-items: baseline;
+            gap: 0.6rem;
+        }
+
+        .brand-logo .script {
+            font-family: 'Pinyon Script', cursive;
+            font-size: 2.1rem;
+            color: var(--cream-ivory);
+            line-height: 1;
+        }
+
+        .brand-logo .sub-label {
+            font-size: 0.62rem;
+            text-transform: uppercase;
+            letter-spacing: 0.22em;
+            color: var(--cream-warm);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 1.65rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: rgba(251, 248, 243, 0.78);
+            padding-bottom: 4px;
+            position: relative;
+            transition: color 0.25s ease;
+        }
+
+        .nav-menu a:hover,
+        .nav-menu a.active {
+            color: var(--cream-pure);
+        }
+
+        .nav-menu a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1.5px;
+            background: var(--cream-warm);
+        }
+
+        /* =========================================================================
+           SIGNATURE BOUTIQUE AWNING STRIPES
+           ========================================================================= */
+        .awning-stripe-border {
+            width: 100%;
+            height: 28px;
+            background: repeating-linear-gradient(
+                90deg,
+                var(--midnight-blue) 0px,
+                var(--midnight-blue) 28px,
+                var(--cream-pure) 28px,
+                var(--cream-pure) 56px
+            );
+            border-bottom: 1px solid rgba(10, 24, 46, 0.12);
+        }
+
+        .awning-stripe-border.top-inverted {
+            background: repeating-linear-gradient(
+                90deg,
+                var(--cream-pure) 0px,
+                var(--cream-pure) 28px,
+                var(--midnight-blue) 28px,
+                var(--midnight-blue) 56px
+            );
+            border-top: 1px solid rgba(10, 24, 46, 0.12);
+            border-bottom: none;
+        }
+
+        /* =========================================================================
+           1. HERO SECTION — TILTED RIBBON BANNER + EDITORIAL QUOTE
+           ========================================================================= */
+        .contact-hero-section {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 4.4rem 2rem 3.8rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .tilted-ribbon-tag {
+            display: inline-block;
+            background: var(--midnight-blue);
+            color: var(--cream-ivory);
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.45rem;
+            letter-spacing: 0.04em;
+            padding: 0.45rem 2.1rem;
+            border: 1px solid var(--cream-warm);
+            box-shadow: 0 12px 28px rgba(5, 13, 26, 0.16);
+            transform: rotate(-4deg);
+            margin-bottom: 1.6rem;
+        }
+
+        .contact-main-title {
+            font-size: clamp(2.8rem, 5vw, 4.3rem);
+            font-weight: 500;
+            line-height: 1.08;
+            color: var(--midnight-abyss);
+            margin-bottom: 1.1rem;
+        }
+
+        .contact-main-title em {
+            font-family: 'Pinyon Script', cursive;
+            font-style: normal;
+            font-size: 1.25em;
+            color: var(--midnight-blue);
+        }
+
+        .contact-hero-subtitle {
+            font-size: 1.02rem;
+            color: var(--ink-muted);
+            max-width: 560px;
+            margin: 0 auto 2rem;
+            line-height: 1.85;
+        }
+
+        .editorial-divider-ornament {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.9rem;
+            font-size: 0.72rem;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: var(--midnight-blue);
+            font-weight: 600;
+        }
+
+        .editorial-divider-ornament::before,
+        .editorial-divider-ornament::after {
+            content: '';
+            width: 56px;
+            height: 1px;
+            background: var(--cream-border);
+        }
+
+        /* =========================================================================
+           2. CONTINUOUS HORIZONTAL ANIMATED MARQUEE
+           ========================================================================= */
+        .marquee-band-wrapper {
+            background: var(--midnight-abyss);
+            color: var(--cream-ivory);
+            border-top: 1px solid var(--cream-warm);
+            border-bottom: 1px solid var(--cream-warm);
+            padding: 0.95rem 0;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .marquee-track {
+            display: inline-flex;
+            align-items: center;
+            animation: smoothMarqueeScroll 26s linear infinite;
+        }
+
+        .marquee-band-wrapper:hover .marquee-track {
+            animation-play-state: paused;
+        }
+
+        .marquee-item {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.22rem;
+            letter-spacing: 0.14em;
+            color: var(--cream-ivory);
+            padding-right: 2.2rem;
+        }
+
+        @keyframes smoothMarqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* =========================================================================
+           3. CONTACT & SOCIAL MEDIA SHOWCASE (INSTAGRAM, TIKTOK & EMAIL)
+           ========================================================================= */
+        .social-boutique-section {
+            background:
+                radial-gradient(circle at 50% 0%, rgba(223, 207, 174, 0.28) 0%, transparent 55%),
+                var(--cream-pure);
+            padding: 5rem 2rem 4.8rem;
+        }
+
+        .social-container {
+            max-width: 1120px;
+            margin: 0 auto;
+        }
+
+        .social-three-col-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.8rem;
+        }
+
+        .social-boutique-card {
+            background: var(--pure-white);
+            border: 1.5px solid var(--cream-border);
+            border-radius: 26px;
+            padding: 2.4rem 1.8rem;
+            text-align: center;
+            box-shadow: 0 20px 45px rgba(5, 13, 26, 0.08);
+            position: relative;
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .social-boutique-card::before {
+            content: '';
+            position: absolute;
+            inset: 9px;
+            border: 1px dashed rgba(10, 24, 46, 0.14);
+            border-radius: 19px;
+            pointer-events: none;
+        }
+
+        .social-boutique-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 28px 58px rgba(5, 13, 26, 0.15);
+        }
+
+        .social-icon-medallion {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: var(--midnight-blue);
+            color: var(--cream-ivory);
+            border: 2px solid var(--cream-warm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.25rem;
+            box-shadow: 0 12px 26px rgba(5, 13, 26, 0.22);
+            transition: transform 0.35s ease;
+        }
+
+        .social-boutique-card:hover .social-icon-medallion {
+            transform: scale(1.07) rotate(-4deg);
+        }
+
+        .social-icon-medallion svg {
+            width: 28px;
+            height: 28px;
+            fill: currentColor;
+        }
+
+        .social-platform-name {
+            font-size: 1.95rem;
+            font-weight: 600;
+            color: var(--midnight-abyss);
+            line-height: 1.1;
+            margin-bottom: 0.35rem;
+        }
+
+        .social-handle-badge {
+            display: inline-block;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            color: var(--midnight-blue);
+            background: var(--cream-ivory);
+            border: 1px solid var(--cream-border);
+            padding: 0.25rem 0.85rem;
+            border-radius: 999px;
+            margin-bottom: 1.1rem;
+            word-break: break-all;
+        }
+
+        .social-desc {
+            font-size: 0.92rem;
+            color: var(--ink-muted);
+            line-height: 1.72;
+            margin-bottom: 1.75rem;
+            max-width: 270px;
+        }
+
+        .card-action-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.55rem;
+            width: 100%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .btn-social-visit {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.45rem;
+            text-decoration: none;
+            background: var(--midnight-abyss);
+            color: var(--cream-pure);
+            border: 1.5px solid var(--midnight-abyss);
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.82rem 1.7rem;
+            border-radius: 999px;
+            transition: all 0.28s ease;
+        }
+
+        .btn-social-visit:hover {
+            background: var(--cream-ivory);
+            color: var(--midnight-abyss);
+            border-color: var(--midnight-abyss);
+        }
+
+        .btn-copy-email {
+            background: transparent;
+            border: 1px solid var(--cream-border);
+            color: var(--midnight-blue);
+            font-size: 0.66rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.35rem 0.95rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .btn-copy-email:hover {
+            background: var(--cream-ivory);
+        }
+
+        /* =========================================================================
+           4. CLOSING MESSAGE ("Made with love by Tiya ♡")
+           ========================================================================= */
+        .closing-love-band {
+            background: var(--midnight-blue);
+            color: var(--cream-pure);
+            padding: 4.2rem 2rem;
+            text-align: center;
+            border-top: 1px solid var(--cream-warm);
+        }
+
+        .closing-love-band .script-signoff {
+            font-family: 'Pinyon Script', cursive;
+            font-size: 2.3rem;
+            color: var(--cream-warm);
+            display: block;
+            margin-bottom: 0.2rem;
+        }
+
+        .closing-love-band h3 {
+            font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+            font-weight: 500;
+            color: var(--pure-white);
+            margin-bottom: 0.45rem;
+        }
+
+        .closing-love-band p {
+            font-size: 0.88rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cream-ivory);
+            opacity: 0.85;
+        }
+
+        /* =========================================================================
+           5. CLEAN EDITORIAL FOOTER (SERIF BRAND + ALIGNED COPYRIGHT)
+           ========================================================================= */
+        footer {
+            background: #030811;
+            border-top: 1px solid var(--hairline-cream);
+            padding: 2.5rem 2.4rem;
+            color: var(--cream-pure);
+        }
+
+        .footer-wrap {
+            max-width: 1160px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+        }
+
+        .footer-brand {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.35rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            color: var(--cream-ivory);
+        }
+
+        .footer-sitemap {
+            margin-top: 0.35rem;
+            font-size: 0.65rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--cream-warm);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+        }
+
+        .footer-sitemap a {
+            color: var(--cream-pure);
+            text-decoration: none;
+        }
+
+        .footer-sitemap a:hover { color: var(--cream-warm); }
+
+        .footer-info {
+            text-align: right;
+            font-size: 0.74rem;
+            color: rgba(251, 248, 243, 0.68);
+        }
+
+        @media (max-width: 920px) {
+            .social-three-col-grid { grid-template-columns: 1fr; max-width: 440px; margin: 0 auto; }
+            .nav-menu { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 0. TOP UTILITY BAR & NAVIGATION -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 04:31:00 PM</span>
+            </div>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <header class="boutique-header">
+        <nav class="navbar-container" aria-label="Main Navigation">
+            <a href="index.html" class="brand-logo">
+                <span class="script">Tiya's</span>
+                <span class="sub-label" data-en="Little Space • Contact" data-bm="Ruang Kecil • Hubungi">Little Space • Contact</span>
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" data-en="Home" data-bm="Utama">Home</a></li>
+                <li><a href="about.html" data-en="About" data-bm="Biodata">About</a></li>
+                <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                <li><a href="experience.html" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                <li><a href="family.html" data-en="Family" data-bm="Keluarga">Family</a></li>
+                <li><a href="gallery.html" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                <li><a href="contact.html" class="active" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+            </ul>
+        </nav>
+
+        <!-- Boutique Striped Awning Border -->
+        <div class="awning-stripe-border" aria-hidden="true"></div>
+    </header>
+
+    <main>
+        <!-- 1. HERO SECTION -->
+        <section class="contact-hero-section">
+            <div class="tilted-ribbon-tag" data-en="Say Hello ✧" data-bm="Sapa Saya ✧">Say Hello ✧</div>
+
+            <h1 class="contact-main-title">
+                <em data-en="Let's Stay" data-bm="Mari Terus">Let's Stay</em>
+                <span data-en="Connected ♡" data-bm="Berhubung ♡">Connected ♡</span>
+            </h1>
+
+            <p class="contact-hero-subtitle"
+               data-en="Thank you for visiting my little space! Feel free to hit me up on my social media."
+               data-bm="Terima kasih kerana melawat ruang kecil saya! Jangan segan untuk berhubung dengan saya di media sosial atau emel.">
+                Thank you for visiting my little space! Feel free to hit me up on my social media.
+            </p>
+
+            <div class="editorial-divider-ornament" data-en="TIYA'S SOCIAL &amp; EMAIL CORNERS" data-bm="RUANG SOSIAL &amp; EMEL TIYA">TIYA'S SOCIAL &amp; EMAIL CORNERS</div>
+        </section>
+
+        <!-- 2. CONTINUOUS HORIZONTAL ANIMATED MARQUEE -->
+        <div class="marquee-band-wrapper" aria-label="Scrolling Welcome Banner">
+            <div class="marquee-track">
+                <span class="marquee-item">♡ LET'S STAY CONNECTED ✧ THANK YOU FOR VISITING MY LITTLE SPACE ♡ SAY HELLO ✧</span>
+                <span class="marquee-item">♡ LET'S STAY CONNECTED ✧ THANK YOU FOR VISITING MY LITTLE SPACE ♡ SAY HELLO ✧</span>
+                <span class="marquee-item">♡ LET'S STAY CONNECTED ✧ THANK YOU FOR VISITING MY LITTLE SPACE ♡ SAY HELLO ✧</span>
+                <span class="marquee-item">♡ LET'S STAY CONNECTED ✧ THANK YOU FOR VISITING MY LITTLE SPACE ♡ SAY HELLO ✧</span>
+            </div>
+        </div>
+        <div class="awning-stripe-border" aria-hidden="true"></div>
+
+        <!-- 3. CONTACT CHANNELS (INSTAGRAM, TIKTOK & EMAIL) -->
+        <section class="social-boutique-section">
+            <div class="social-container">
+                <div class="social-three-col-grid">
+                    <!-- INSTAGRAM CARD -->
+                    <article class="social-boutique-card">
+                        <div>
+                            <div class="social-icon-medallion" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </div>
+
+                            <h2 class="social-platform-name">Instagram</h2>
+                            <span class="social-handle-badge">@nfftiha</span>
+                            <p class="social-desc" data-en="A glimpse of my life." data-bm="Cebisan kisah kehidupan saya.">A glimpse of my life.</p>
+                        </div>
+
+                        <div class="card-action-group">
+                            <a href="https://www.instagram.com/nfftiha/" target="_blank" rel="noopener noreferrer" class="btn-social-visit" data-en="Visit Instagram ↗" data-bm="Lawat Instagram ↗">Visit Instagram ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- TIKTOK CARD -->
+                    <article class="social-boutique-card">
+                        <div>
+                            <div class="social-icon-medallion" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                                </svg>
+                            </div>
+
+                            <h2 class="social-platform-name">TikTok</h2>
+                            <span class="social-handle-badge">@nf.h7</span>
+                            <p class="social-desc" data-en="Digital diary (video &amp; photo dump)." data-bm="Diari digital (himpunan video &amp; foto).">Digital diary (video &amp; photo dump).</p>
+                        </div>
+
+                        <div class="card-action-group">
+                            <a href="https://www.tiktok.com/@nf.h7" target="_blank" rel="noopener noreferrer" class="btn-social-visit" data-en="Visit TikTok ↗" data-bm="Lawat TikTok ↗">Visit TikTok ↗</a>
+                        </div>
+                    </article>
+
+                    <!-- EMAIL CARD -->
+                    <article class="social-boutique-card">
+                        <div>
+                            <div class="social-icon-medallion" aria-hidden="true">
+                                <svg viewBox="0 0 24 24">
+                                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                            </div>
+
+                            <h2 class="social-platform-name">Email</h2>
+                            <span class="social-handle-badge">nnfftihahh@gmail.com</span>
+                            <p class="social-desc" data-en="Drop me a note or academic inquiry anytime." data-bm="Hantarkan pesanan atau pertanyaan akademik bila-bila masa.">Drop me a note or academic inquiry anytime.</p>
+                        </div>
+
+                        <div class="card-action-group">
+                            <a href="mailto:nnfftihahh@gmail.com" class="btn-social-visit" data-en="Send Email ↗" data-bm="Hantar Emel ↗">Send Email ↗</a>
+                            <button type="button" class="btn-copy-email" id="copyEmailBtn" onclick="copyTiyaEmail()" data-en="Copy Address" data-bm="Salin Alamat">Copy Address</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bottom Inverted Awning Trim -->
+        <div class="awning-stripe-border top-inverted" aria-hidden="true"></div>
+
+        <!-- 4. FOOTER MESSAGE ("Made with love by Tiya ♡") -->
+        <section class="closing-love-band">
+            <span class="script-signoff" data-en="Until next time" data-bm="Sehingga berjumpa lagi">Until next time</span>
+            <h3 data-en="Made with love by Tiya ♡" data-bm="Dihasilkan penuh kasih oleh Tiya ♡">Made with love by Tiya ♡</h3>
+            <p data-en="Thank you for being here!" data-bm="Terima kasih kerana sudi singgah!">Thank you for being here!</p>
+        </section>
+    </main>
+
+    <!-- 5. STANDARDIZED EDITORIAL FOOTER -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div style="margin-top: 0.25rem; opacity: 0.75;">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        function switchLang(lang) {
+            try {
+                localStorage.setItem('tiya_lang', lang);
+            } catch (e) {}
+
+            document.documentElement.lang = (lang === 'BM') ? 'ms' : 'en';
+
+            const btnEN = document.getElementById('btnLangEN');
+            const btnBM = document.getElementById('btnLangBM');
+            if (btnEN) btnEN.classList.toggle('active', lang === 'EN');
+            if (btnBM) btnBM.classList.toggle('active', lang === 'BM');
+
+            document.querySelectorAll('[data-en][data-bm]').forEach(function(el) {
+                el.textContent = (lang === 'BM') ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+
+        (function initSavedLanguage() {
+            let saved = 'EN';
+            try {
+                saved = localStorage.getItem('tiya_lang') || 'EN';
+            } catch (e) {}
+            switchLang(saved);
+        })();
+
+        function copyTiyaEmail() {
+            const email = 'nnfftihahh@gmail.com';
+            const btn = document.getElementById('copyEmailBtn');
+            const isBM = document.documentElement.lang === 'ms';
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email).then(() => {
+                    if (btn) {
+                        btn.textContent = isBM ? 'Disalin ✓' : 'Copied ✓';
+                        setTimeout(() => {
+                            btn.textContent = isBM ? 'Salin Alamat' : 'Copy Address';
+                        }, 2200);
+                    }
+                });
+            }
+        }
+    </script>
+
+</body>
+</html>

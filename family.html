@@ -1,0 +1,1326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="My Family & Precious Memories — Nur Fatiha Binti Mohamad Hassan (Tiya's Little Space).">
+    <title>Family | Tiya's Little Space</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* =========================================================================
+           TIYA — FAMILY PAGE (UNIFIED MIDNIGHT NAVY & CREAM EDITORIAL)
+           Palette: Midnight Navy Blue, Soft Blue, Warm Cream & Pure White
+           ========================================================================= */
+        :root {
+            --navy-abyss: #071222;
+            --navy-deep: #0D1F38;
+            --navy-panel: #142E52;
+            --soft-blue: #8FB3D9;
+            --soft-blue-light: #D7E6F5;
+            --soft-blue-tint: rgba(143, 179, 217, 0.16);
+            --cream-pure: #FBF8F3;
+            --cream-ivory: #F3EAD9;
+            --cream-warm: #E5D6BD;
+            --pure-white: #FFFFFF;
+            --ink-navy: #0D1F38;
+            --ink-muted: #2B4162;
+            --hairline-cream: rgba(243, 234, 217, 0.26);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--navy-abyss);
+            background-image:
+                radial-gradient(circle at 82% 14%, rgba(143, 179, 217, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 14% 76%, rgba(229, 214, 189, 0.08) 0%, transparent 50%);
+            color: var(--cream-pure);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            line-height: 1.75;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+        /* =========================================================================
+           SUBTLE FLOATING SPARKLE ANIMATION LAYER
+           ========================================================================= */
+        .sparkle-layer {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .sparkle-star {
+            position: absolute;
+            color: var(--soft-blue);
+            user-select: none;
+            animation: sparkleFloat var(--dur, 6.8s) ease-in-out infinite;
+            animation-delay: var(--delay, 0s);
+            text-shadow: 0 0 10px rgba(143, 179, 217, 0.65);
+        }
+
+        .sparkle-star.cream {
+            color: var(--cream-warm);
+            text-shadow: 0 0 10px rgba(229, 214, 188, 0.65);
+        }
+
+        @keyframes sparkleFloat {
+            0%, 100% {
+                transform: translateY(0px) scale(0.85) rotate(0deg);
+                opacity: 0.25;
+            }
+            50% {
+                transform: translateY(-16px) scale(1.18) rotate(14deg);
+                opacity: 0.88;
+            }
+        }
+
+        /* =========================================================================
+           0. TOP UTILITY BAR (LIVE CLOCK & EN/BM)
+           ========================================================================= */
+        .top-utility-strip {
+            background: #040B15;
+            border-bottom: 1px solid var(--hairline-cream);
+            padding: 0.5rem 2.4rem;
+            position: relative;
+            z-index: 10;
+        }
+
+        .utility-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .clock-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.68rem;
+            letter-spacing: 0.16em;
+            color: var(--cream-ivory);
+            text-transform: uppercase;
+        }
+
+        .clock-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--soft-blue);
+            box-shadow: 0 0 8px var(--soft-blue);
+        }
+
+        .lang-toggle {
+            display: inline-flex;
+            gap: 0.35rem;
+        }
+
+        .lang-toggle button {
+            background: transparent;
+            border: 1px solid var(--hairline-cream);
+            color: var(--cream-ivory);
+            font-size: 0.65rem;
+            letter-spacing: 0.14em;
+            padding: 0.24rem 0.68rem;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .lang-toggle button.active {
+            background: var(--cream-ivory);
+            color: var(--navy-abyss);
+            font-weight: 700;
+        }
+
+        /* =========================================================================
+           1. EDITORIAL HEADER & CLEAN 2-COLUMN HERO
+           ========================================================================= */
+        .hero-editorial-wrapper {
+            position: relative;
+            padding-bottom: 4rem;
+        }
+
+        .hero-nav-bar,
+        .hero-split-container {
+            position: relative;
+            z-index: 3;
+        }
+
+        .hero-nav-bar {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 1.5rem 2.4rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1.5rem;
+            border-bottom: 1px solid var(--hairline-cream);
+        }
+
+        .brand-mark {
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .brand-mark .script {
+            font-family: 'Pinyon Script', cursive;
+            font-size: 2.3rem;
+            color: var(--cream-ivory);
+        }
+
+        .brand-mark .sub {
+            font-size: 0.58rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            color: var(--soft-blue);
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.8rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: rgba(251, 248, 243, 0.78);
+            padding-bottom: 4px;
+            position: relative;
+            transition: color 0.25s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--pure-white);
+        }
+
+        .nav-links a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: var(--soft-blue);
+        }
+
+        .hero-split-container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 3.4rem 2.4rem 0;
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 3.4rem;
+            align-items: center;
+        }
+
+        .hero-kicker {
+            display: inline-block;
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.24em;
+            color: var(--soft-blue);
+            margin-bottom: 0.75rem;
+        }
+
+        .hero-copy-col h1 {
+            font-size: clamp(2.5rem, 4.2vw, 3.6rem);
+            font-weight: 400;
+            line-height: 1.08;
+            color: var(--pure-white);
+            margin-bottom: 1.2rem;
+        }
+
+        .hero-copy-col h1 em {
+            font-family: 'Pinyon Script', cursive;
+            font-style: normal;
+            font-size: 1.3em;
+            color: var(--cream-warm);
+            margin-left: 0.3rem;
+        }
+
+        .hero-copy-col p {
+            font-size: 0.94rem;
+            font-weight: 300;
+            color: rgba(251, 248, 243, 0.85);
+            line-height: 1.88;
+            margin-bottom: 1.9rem;
+            max-width: 510px;
+        }
+
+        .hero-btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+        }
+
+        .btn-pill-cream {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            background: var(--cream-pure);
+            color: var(--navy-abyss);
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            padding: 0.8rem 1.5rem;
+            border-radius: 999px;
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+
+        .btn-pill-cream:hover {
+            transform: translateY(-2px);
+            background: var(--soft-blue);
+        }
+
+        .btn-pill-glass {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            background: rgba(143, 179, 217, 0.14);
+            border: 1px solid var(--soft-blue);
+            color: var(--pure-white);
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            padding: 0.8rem 1.5rem;
+            border-radius: 999px;
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+
+        .btn-pill-glass:hover {
+            transform: translateY(-2px);
+            background: var(--cream-ivory);
+            color: var(--navy-abyss);
+            border-color: var(--cream-ivory);
+        }
+
+        /* Hero Framed Portrait Card */
+        .hero-frame-card {
+            background: rgba(13, 31, 56, 0.78);
+            border: 1px solid var(--hairline-cream);
+            border-radius: 26px;
+            padding: 14px;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 26px 55px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-frame-card img {
+            width: 100%;
+            height: 360px;
+            object-fit: cover;
+            border-radius: 18px;
+            display: block;
+        }
+
+        .hero-frame-caption {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.9rem 0.5rem 0.2rem;
+            gap: 0.8rem;
+        }
+
+        .hero-frame-caption strong {
+            font-size: 0.88rem;
+            color: var(--pure-white);
+        }
+
+        .hero-frame-caption span {
+            font-size: 0.66rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--soft-blue);
+        }
+
+        /* =========================================================================
+           2. FAMILY TRIBUTE QUOTE PANEL
+           ========================================================================= */
+        .tribute-band {
+            max-width: 1180px;
+            margin: 0 auto 4.5rem;
+            padding: 0 2.4rem;
+        }
+
+        .tribute-glass-box {
+            background: rgba(13, 31, 56, 0.72);
+            border: 1px solid var(--hairline-cream);
+            border-radius: 26px;
+            padding: 2.5rem 3rem;
+            backdrop-filter: blur(12px);
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 2.8rem;
+            align-items: center;
+            box-shadow: 0 22px 48px rgba(0, 0, 0, 0.42);
+        }
+
+        .tribute-left .kicker {
+            display: inline-block;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.24em;
+            color: var(--soft-blue);
+            margin-bottom: 0.5rem;
+        }
+
+        .tribute-left h2 {
+            font-size: clamp(1.95rem, 3.2vw, 2.6rem);
+            font-weight: 400;
+            line-height: 1.15;
+            color: var(--pure-white);
+        }
+
+        .tribute-right {
+            border-left: 1px solid var(--hairline-cream);
+            padding-left: 2.4rem;
+        }
+
+        .tribute-right blockquote {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.38rem;
+            line-height: 1.45;
+            color: var(--cream-warm);
+            margin-bottom: 0.75rem;
+        }
+
+        .tribute-right p {
+            font-size: 0.88rem;
+            font-weight: 300;
+            color: rgba(251, 248, 243, 0.8);
+            line-height: 1.8;
+        }
+
+        /* =========================================================================
+           3. THREE-COLUMN FAMILY PORTRAITS SECTION (CLEAN CREAM CARDS)
+           ========================================================================= */
+        .collections-band {
+            max-width: 1180px;
+            margin: 0 auto 5rem;
+            padding: 0 2.4rem;
+        }
+
+        .section-heading-center {
+            text-align: center;
+            margin-bottom: 2.8rem;
+        }
+
+        .section-heading-center .kicker {
+            display: block;
+            font-size: 0.68rem;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--soft-blue);
+            margin-bottom: 0.35rem;
+        }
+
+        .section-heading-center h2 {
+            font-size: clamp(2.1rem, 3.8vw, 3.1rem);
+            font-weight: 400;
+            color: var(--pure-white);
+        }
+
+        .section-heading-center h2 em {
+            font-family: 'Pinyon Script', cursive;
+            font-style: normal;
+            font-size: 1.32em;
+            color: var(--cream-warm);
+            margin-left: 0.3rem;
+        }
+
+        .three-portraits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            align-items: stretch;
+        }
+
+        .portrait-story-card {
+            background: var(--cream-pure);
+            color: var(--ink-navy);
+            border: 1.5px solid var(--cream-warm);
+            border-radius: 26px;
+            padding: 15px 15px 1.8rem;
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .portrait-story-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.58);
+        }
+
+        .portrait-story-card.featured-center {
+            background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy-panel) 100%);
+            color: var(--cream-pure);
+            border-color: var(--soft-blue);
+        }
+
+        .portrait-img-frame {
+            width: 100%;
+            height: 330px;
+            border-radius: 18px;
+            overflow: hidden;
+            margin-bottom: 1.3rem;
+            background: #E8EFF7;
+        }
+
+        .portrait-img-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.45s ease;
+        }
+
+        .portrait-story-card:hover .portrait-img-frame img {
+            transform: scale(1.04);
+        }
+
+        .portrait-card-body {
+            padding: 0 0.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-sub-kicker {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.64rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--navy-panel);
+            margin-bottom: 0.45rem;
+        }
+
+        .portrait-story-card.featured-center .card-sub-kicker {
+            color: var(--soft-blue);
+        }
+
+        .portrait-card-body h3 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--navy-abyss);
+            margin-bottom: 0.65rem;
+        }
+
+        .portrait-story-card.featured-center .portrait-card-body h3 {
+            color: var(--pure-white);
+        }
+
+        .portrait-card-body p {
+            font-size: 0.88rem;
+            color: var(--ink-muted);
+            line-height: 1.82;
+        }
+
+        .portrait-story-card.featured-center .portrait-card-body p {
+            color: rgba(251, 248, 243, 0.86);
+        }
+
+        /* =========================================================================
+           4. INTERACTIVE OPEN/CLOSE ENVELOPE NOTE ("TO MY DEAREST FAMILY")
+           ========================================================================= */
+        .envelope-section-band {
+            position: relative;
+            max-width: 1180px;
+            margin: 0 auto 5rem;
+            padding: 0 2.4rem;
+        }
+
+        .envelope-panel-container {
+            position: relative;
+            background: rgba(13, 31, 56, 0.72);
+            border: 1px solid var(--hairline-cream);
+            border-radius: 30px;
+            padding: 3.5rem 2.4rem;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 26px 56px rgba(0, 0, 0, 0.46);
+            overflow: hidden;
+        }
+
+        .envelope-header {
+            position: relative;
+            z-index: 3;
+            text-align: center;
+            margin-bottom: 2.3rem;
+        }
+
+        .envelope-header span {
+            display: block;
+            font-size: 0.66rem;
+            text-transform: uppercase;
+            letter-spacing: 0.26em;
+            color: var(--soft-blue);
+            margin-bottom: 0.4rem;
+        }
+
+        .envelope-header h2 {
+            font-size: clamp(2.1rem, 3.6vw, 2.9rem);
+            font-weight: 400;
+            color: var(--pure-white);
+        }
+
+        .envelope-header h2 em {
+            font-family: 'Pinyon Script', cursive;
+            font-style: normal;
+            font-size: 1.3em;
+            color: var(--cream-warm);
+            margin-left: 0.25rem;
+        }
+
+        .envelope-header p {
+            font-size: 0.85rem;
+            color: rgba(251, 248, 243, 0.76);
+            margin-top: 0.35rem;
+        }
+
+        .envelope-stage {
+            position: relative;
+            z-index: 3;
+            max-width: 620px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .envelope-wrapper {
+            position: relative;
+            width: 100%;
+            max-width: 560px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .envelope-wrapper:not(.is-open):hover {
+            transform: translateY(-4px);
+        }
+
+        .envelope-shell {
+            position: relative;
+            width: 100%;
+            min-height: 280px;
+            background: linear-gradient(160deg, var(--cream-ivory) 0%, var(--cream-warm) 100%);
+            border: 1.5px solid var(--cream-pure);
+            border-radius: 22px;
+            box-shadow: 0 24px 52px rgba(0, 0, 0, 0.45);
+            overflow: hidden;
+            transition: all 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .envelope-flap {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 150px;
+            background: linear-gradient(180deg, #DFCDAE 0%, #EFE4D0 100%);
+            clip-path: polygon(0 0, 100% 0, 50% 95%);
+            transform-origin: top center;
+            transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease;
+            z-index: 4;
+            border-top: 1px solid rgba(255, 255, 255, 0.6);
+        }
+
+        .envelope-wrapper.is-open .envelope-flap {
+            transform: rotateX(180deg);
+            opacity: 0.18;
+            z-index: 1;
+        }
+
+        .envelope-pocket-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 35%, rgba(21, 46, 82, 0.08) 100%);
+            pointer-events: none;
+            z-index: 3;
+            transition: opacity 0.4s ease;
+        }
+
+        .envelope-wrapper.is-open .envelope-pocket-overlay {
+            opacity: 0;
+        }
+
+        .wax-seal-badge {
+            position: absolute;
+            top: 118px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+            width: 68px;
+            height: 68px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #1F4477 0%, var(--navy-abyss) 100%);
+            border: 2.5px solid var(--cream-pure);
+            color: var(--cream-ivory);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 26px rgba(7, 18, 34, 0.45);
+            transition: all 0.45s ease;
+        }
+
+        .wax-seal-badge span.sym {
+            font-size: 1.25rem;
+            line-height: 1;
+            color: var(--soft-blue);
+        }
+
+        .wax-seal-badge small {
+            font-size: 0.5rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .envelope-wrapper.is-open .wax-seal-badge {
+            opacity: 0;
+            transform: translateX(-50%) scale(0.6);
+            pointer-events: none;
+        }
+
+        .envelope-closed-front {
+            position: relative;
+            z-index: 4;
+            padding-top: 200px;
+            padding-bottom: 1.7rem;
+            text-align: center;
+            color: var(--navy-abyss);
+            transition: opacity 0.35s ease;
+        }
+
+        .envelope-closed-front h3 {
+            font-size: 1.65rem;
+            font-weight: 700;
+            color: var(--navy-abyss);
+        }
+
+        .envelope-closed-front span {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--navy-panel);
+        }
+
+        .envelope-wrapper.is-open .envelope-closed-front {
+            display: none;
+        }
+
+        .letter-paper-sheet {
+            display: none;
+            position: relative;
+            z-index: 4;
+            margin: 1.4rem;
+            background: var(--pure-white);
+            border: 1px solid var(--cream-warm);
+            border-radius: 18px;
+            padding: 2.2rem 2.3rem;
+            color: var(--ink-navy);
+            box-shadow: 0 16px 36px rgba(11, 27, 50, 0.14);
+            animation: letterSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .envelope-wrapper.is-open .letter-paper-sheet {
+            display: block;
+        }
+
+        @keyframes letterSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .letter-top-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(11, 27, 50, 0.1);
+            padding-bottom: 0.7rem;
+            margin-bottom: 1.25rem;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--navy-panel);
+        }
+
+        .letter-paper-sheet h4 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--navy-abyss);
+            margin-bottom: 0.95rem;
+        }
+
+        .letter-paper-sheet p {
+            font-size: 0.93rem;
+            color: #273D5E;
+            line-height: 1.85;
+            margin-bottom: 1rem;
+        }
+
+        .letter-signoff {
+            margin-top: 1.4rem;
+            padding-top: 1rem;
+            border-top: 1px dashed rgba(11, 27, 50, 0.18);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .letter-signoff .sig {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--navy-abyss);
+            line-height: 1.35;
+        }
+
+        .close-envelope-btn {
+            background: var(--navy-abyss);
+            color: var(--cream-pure);
+            border: none;
+            border-radius: 999px;
+            padding: 0.5rem 1.15rem;
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: background-color 0.25s ease;
+        }
+
+        .close-envelope-btn:hover {
+            background: var(--navy-panel);
+        }
+
+        /* =========================================================================
+           5. CHILDHOOD MEMORY SPOTLIGHT — sibling.jpg (UNIFIED CREAM BENTO CARD)
+           ========================================================================= */
+        .childhood-banner-band {
+            max-width: 1180px;
+            margin: 0 auto 5rem;
+            padding: 0 2.4rem;
+        }
+
+        .childhood-banner-card {
+            background: var(--cream-pure);
+            color: var(--ink-navy);
+            border: 1.5px solid var(--cream-warm);
+            border-radius: 28px;
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 0.92fr 1.08fr;
+            gap: 2.6rem;
+            align-items: center;
+            box-shadow: 0 28px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .childhood-photo-box {
+            background: var(--pure-white);
+            padding: 12px;
+            border-radius: 22px;
+            border: 1px solid rgba(13, 31, 56, 0.14);
+            box-shadow: 0 14px 30px rgba(7, 18, 34, 0.1);
+        }
+
+        .childhood-photo-box img {
+            width: 100%;
+            height: 340px;
+            object-fit: cover;
+            border-radius: 14px;
+            display: block;
+        }
+
+        .childhood-copy-box .kicker {
+            display: inline-block;
+            font-size: 0.66rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--navy-panel);
+            background: var(--soft-blue-light);
+            padding: 0.35rem 0.95rem;
+            border-radius: 999px;
+            margin-bottom: 0.85rem;
+        }
+
+        .childhood-copy-box h2 {
+            font-size: clamp(2rem, 3.2vw, 2.7rem);
+            font-weight: 600;
+            line-height: 1.15;
+            color: var(--navy-abyss);
+            margin-bottom: 0.95rem;
+        }
+
+        .childhood-copy-box h2 em {
+            font-style: italic;
+            font-weight: 500;
+            color: var(--navy-panel);
+        }
+
+        .childhood-copy-box p {
+            font-size: 0.93rem;
+            color: var(--ink-muted);
+            line-height: 1.85;
+            margin-bottom: 1.65rem;
+        }
+
+        .btn-navy-solid {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            background: var(--navy-abyss);
+            color: var(--cream-pure);
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            padding: 0.82rem 1.55rem;
+            border-radius: 999px;
+            transition: transform 0.25s ease, background-color 0.25s ease;
+        }
+
+        .btn-navy-solid:hover {
+            transform: translateY(-2px);
+            background: var(--navy-panel);
+        }
+
+        /* =========================================================================
+           6. FOOTER WITH CLEAN EDITORIAL SERIF FONT (MATCHING ALL PAGES)
+           ========================================================================= */
+        footer {
+            background: #040B15;
+            border-top: 1px solid var(--hairline-cream);
+            padding: 2.5rem 2.4rem;
+            color: var(--cream-pure);
+        }
+
+        .footer-wrap {
+            max-width: 1220px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.2rem;
+        }
+
+        .footer-brand {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 1.35rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            color: var(--cream-ivory);
+        }
+
+        .footer-sitemap {
+            margin-top: 0.35rem;
+            font-size: 0.65rem;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--soft-blue);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .footer-sitemap a {
+            color: var(--cream-pure);
+            text-decoration: none;
+            transition: color 0.25s ease;
+        }
+
+        .footer-sitemap a:hover { color: var(--soft-blue); }
+
+        .footer-info {
+            text-align: right;
+            font-size: 0.74rem;
+            color: rgba(251, 248, 243, 0.68);
+        }
+
+        @media (max-width: 960px) {
+            .hero-split-container,
+            .tribute-glass-box,
+            .three-portraits-grid,
+            .childhood-banner-card { grid-template-columns: 1fr; }
+            .tribute-right { border-left: none; padding-left: 0; border-top: 1px solid var(--hairline-cream); padding-top: 1.4rem; }
+            .nav-links { display: none; }
+            .letter-paper-sheet { padding: 1.6rem 1.4rem; margin: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 0. TOP UTILITY BAR -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 11:01:00 PM</span>
+            </div>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. EDITORIAL HEADER & CLEAN 2-COLUMN HERO -->
+    <section class="hero-editorial-wrapper">
+        <div class="sparkle-layer" aria-hidden="true">
+            <span class="sparkle-star" style="top:15%; left:6%; font-size:1.15rem; --dur:6.2s; --delay:0s;">✦</span>
+            <span class="sparkle-star cream" style="top:24%; left:44%; font-size:0.9rem; --dur:7.5s; --delay:1.1s;">✧</span>
+            <span class="sparkle-star" style="top:72%; left:5%; font-size:0.95rem; --dur:6.8s; --delay:0.5s;">⋆</span>
+            <span class="sparkle-star cream" style="top:18%; right:8%; font-size:1.25rem; --dur:7s; --delay:1.7s;">✦</span>
+            <span class="sparkle-star" style="bottom:14%; left:46%; font-size:0.9rem; --dur:8s; --delay:0.9s;">✧</span>
+        </div>
+
+        <nav class="hero-nav-bar" aria-label="Main Navigation">
+            <a href="index.html" class="brand-mark">
+                <span class="script">Tiya</span>
+                <span class="sub">Nur Fatiha • Family</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html" data-en="Home" data-bm="Utama">Home</a></li>
+                <li><a href="about.html" data-en="About Me" data-bm="Tentang Saya">About Me</a></li>
+                <li><a href="education.html" data-en="Education" data-bm="Pendidikan">Education</a></li>
+                <li><a href="experience.html" data-en="Experience" data-bm="Pengalaman">Experience</a></li>
+                <li><a href="family.html" class="active" data-en="Family" data-bm="Keluarga">Family</a></li>
+                <li><a href="gallery.html" data-en="Gallery" data-bm="Galeri">Gallery</a></li>
+                <li><a href="contact.html" data-en="Contact" data-bm="Hubungi">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-split-container">
+            <div class="hero-copy-col">
+                <span class="hero-kicker" data-en="✦ TIYA'S LITTLE SPACE • HEART & HOME" data-bm="✦ RUANG KECIL TIYA • KASIH & KELUARGA">✦ TIYA'S LITTLE SPACE • HEART &amp; HOME</span>
+                <h1>
+                    <span data-en="My" data-bm="Keluarga">My</span>
+                    <em data-en="Beloved Family" data-bm="Tersayang">Beloved Family</em>
+                </h1>
+                <p data-en="My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together."
+                   data-bm="Keluarga kecilku, sumber kasih sayang dan kekuatan terbesarku. Saya amat bersyukur atas setiap detik yang dikongsi dan kenangan yang terus kami cipta bersama.">
+                    My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together.
+                </p>
+                <div class="hero-btn-row">
+                    <a href="#family-moments" class="btn-pill-cream" data-en="Explore Memories ↓" data-bm="Lihat Kenangan ↓">Explore Memories ↓</a>
+                    <a href="#family-envelope" class="btn-pill-glass" data-en="✉ Read Family Note" data-bm="✉ Baca Surat Keluarga">✉ Read Family Note</a>
+                </div>
+            </div>
+
+            <div class="hero-frame-card">
+                <img src="familygroup.jpg" alt="My Little Family"
+                     onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/familygroup.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/familygroup.jpg';}">
+                <div class="hero-frame-caption">
+                    <strong>My Little Family</strong>
+                    <span>Love &amp; Strength</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. FAMILY PHILOSOPHY & TRIBUTE PANEL -->
+    <section class="tribute-band">
+        <div class="tribute-glass-box">
+            <div class="tribute-left">
+                <span class="kicker" data-en="BOND & GRATITUDE" data-bm="IKATAN & KESYUKURAN">BOND &amp; GRATITUDE</span>
+                <h2 data-en="Where Love Begins & Memories Stay Forever"
+                    data-bm="Tempat Kasih Bermula & Kenangan Kekal Abadi">
+                    Where Love Begins &amp; Memories Stay Forever
+                </h2>
+            </div>
+
+            <div class="tribute-right">
+                <blockquote
+                    data-en="“Every photograph holds a quiet story of love, gratitude, and the people who shaped who I am today.”"
+                    data-bm="“Setiap keping gambar menyimpan kisah kasih sayang, kesyukuran, dan insan-insan yang membentuk diri saya hari ini.”">
+                    “Every photograph holds a quiet story of love, gratitude, and the people who shaped who I am today.”
+                </blockquote>
+                <p data-en="From everyday laughter with my mother and younger sibling to cherished Hari Raya traditions and joyful gatherings with my cousin, family remains the anchor of my life."
+                   data-bm="Daripada tawa harian bersama ibu dan adik hingga tradisi indah Hari Raya serta detik ceria bersama sepupu, keluarga sentiasa menjadi tunjang kehidupan saya.">
+                    From everyday laughter with my mother and younger sibling to cherished Hari Raya traditions and joyful gatherings with my cousin, family remains the anchor of my life.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. THREE-COLUMN FAMILY PORTRAITS SECTION -->
+    <section class="collections-band" id="family-moments">
+        <div class="section-heading-center">
+            <span class="kicker" data-en="CHERISHED CHAPTERS" data-bm="BAB TERINDAH">CHERISHED CHAPTERS</span>
+            <h2><span data-en="Moments that" data-bm="Detik yang">Moments that</span> <em data-en="Stay with Me" data-bm="Kekal di Hati">Stay with Me</em></h2>
+        </div>
+
+        <div class="three-portraits-grid">
+            <!-- 1. My Little Family -->
+            <article class="portrait-story-card">
+                <div class="portrait-img-frame">
+                    <img src="familygroup.jpg" alt="My photo with my mother and younger sibling"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/familygroup.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/familygroup.jpg';}">
+                </div>
+                <div class="portrait-card-body">
+                    <div class="card-sub-kicker">
+                        <span>01 • Immediate Family</span>
+                        <span>→</span>
+                    </div>
+                    <h3 data-en="My Little Family" data-bm="Keluarga Kecilku">My Little Family</h3>
+                    <p data-en="My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together."
+                       data-bm="Keluarga kecilku, sumber kasih sayang dan kekuatan terbesarku. Saya amat bersyukur atas setiap detik yang dikongsi dan kenangan yang terus kami cipta bersama.">
+                        My little family, my biggest source of love and strength. I am grateful for the moments we share and the memories we continue to create together.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 2. A Precious Raya Memory -->
+            <article class="portrait-story-card featured-center">
+                <div class="portrait-img-frame">
+                    <img src="raya.jpg" alt="Mother and father greeting each other by salam during Hari Raya"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/raya.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/raya.jpg';}">
+                </div>
+                <div class="portrait-card-body">
+                    <div class="card-sub-kicker">
+                        <span>02 • In Loving Memory</span>
+                        <span>✦</span>
+                    </div>
+                    <h3 data-en="A Precious Raya Memory" data-bm="Kenangan Indah Hari Raya">A Precious Raya Memory</h3>
+                    <p data-en="A precious memory that I will always keep close to my heart. Moments like these remind me of the love and memories that will never fade. Although Dad is no longer with us, he will always be remembered."
+                       data-bm="Kenangan amat berharga yang akan sentiasa saya simpan rapat di hati. Detik seperti ini mengingatkan saya pada kasih sayang dan memori yang tidak akan pernah pudar. Walaupun Ayah telah tiada bersama kami, dia akan sentiasa dikenang.">
+                        A precious memory that I will always keep close to my heart. Moments like these remind me of the love and memories that will never fade. Although Dad is no longer with us, he will always be remembered.
+                    </p>
+                </div>
+            </article>
+
+            <!-- 3. Little Moments with Cousin -->
+            <article class="portrait-story-card">
+                <div class="portrait-img-frame">
+                    <img src="cousin.jpg" alt="Photo with my cousin"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/cousin.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/cousin.jpg';}">
+                </div>
+                <div class="portrait-card-body">
+                    <div class="card-sub-kicker">
+                        <span>03 • Extended Bond</span>
+                        <span>→</span>
+                    </div>
+                    <h3 data-en="Little Moments with Cousin" data-bm="Detik Manis Bersama Sepupu">Little Moments with Cousin</h3>
+                    <p data-en="A little snapshot of a special bond. Grateful for the laughter, memories and moments shared with family."
+                       data-bm="Sekeping kenangan indah sebuah ikatan yang istimewa. Bersyukur atas gelak tawa, memori dan detik yang dikongsi bersama keluarga.">
+                        A little snapshot of a special bond. Grateful for the laughter, memories and moments shared with family.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4. INTERACTIVE OPEN/CLOSE ENVELOPE NOTE SECTION -->
+    <section class="envelope-section-band" id="family-envelope">
+        <div class="envelope-panel-container">
+            <div class="sparkle-layer" aria-hidden="true">
+                <span class="sparkle-star" style="top:14%; left:10%; font-size:1.15rem; --dur:6s; --delay:0s;">✦</span>
+                <span class="sparkle-star cream" style="top:26%; right:12%; font-size:1.05rem; --dur:7.4s; --delay:0.8s;">✧</span>
+                <span class="sparkle-star" style="bottom:20%; left:14%; font-size:0.9rem; --dur:6.8s; --delay:1.5s;">⋆</span>
+                <span class="sparkle-star cream" style="bottom:16%; right:10%; font-size:1.2rem; --dur:7.2s; --delay:2s;">✦</span>
+            </div>
+
+            <div class="envelope-header">
+                <span data-en="✦ INTERACTIVE KEEPSAKE NOTE" data-bm="✦ SURAT KENANGAN INTERAKTIF">✦ INTERACTIVE KEEPSAKE NOTE</span>
+                <h2><span data-en="A Letter" data-bm="Sepucuk Surat">A Letter</span> <em data-en="From My Heart" data-bm="Dari Hati Saya">From My Heart</em></h2>
+                <p data-en="Click the envelope seal below to open or close the note" data-bm="Klik pada cop mohor sampul di bawah untuk membuka atau menutup surat">Click the envelope seal below to open or close the note</p>
+            </div>
+
+            <div class="envelope-stage">
+                <div class="envelope-wrapper" id="familyEnvelope" onclick="toggleFamilyEnvelope(event)" role="button" tabindex="0" aria-expanded="false" aria-label="Open or close family note">
+                    <div class="envelope-shell">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-pocket-overlay"></div>
+
+                        <!-- Wax Seal Button -->
+                        <div class="wax-seal-badge">
+                            <span class="sym">✦</span>
+                            <small data-en="Open" data-bm="Buka">Open</small>
+                        </div>
+
+                        <!-- Closed Envelope Front -->
+                        <div class="envelope-closed-front">
+                            <h3 data-en="To My Dearest Family" data-bm="Buat Keluargaku Tersayang">To My Dearest Family</h3>
+                            <span data-en="Tap to open envelope ✉" data-bm="Klik untuk buka sampul ✉">Tap to open envelope ✉</span>
+                        </div>
+
+                        <!-- Opened Letter Content -->
+                        <div class="letter-paper-sheet" onclick="event.stopPropagation()">
+                            <div class="letter-top-meta">
+                                <span>Tiya's Little Space</span>
+                                <span>Personal Note 🤍</span>
+                            </div>
+
+                            <h4 data-en="To My Dearest Family," data-bm="Buat Keluargaku Tersayang,">To My Dearest Family,</h4>
+
+                            <p data-en="I just want you to know how much I love and appreciate all of you. Thank you for being part of my life and for all the little moments and memories that I will always treasure."
+                               data-bm="Saya cuma ingin kalian tahu betapa saya menyayangi dan menghargai setiap seorang daripada kalian. Terima kasih kerana menjadi sebahagian daripada hidup saya serta untuk segala detik kecil dan kenangan yang akan sentiasa saya hargai.">
+                                I just want you to know how much I love and appreciate all of you. Thank you for being part of my life and for all the little moments and memories that I will always treasure.
+                            </p>
+
+                            <p data-en="No matter what life brings, I hope we will always stay strong, close and happy together. May Allah always protect us, bless our family with good health, happiness and endless blessings."
+                               data-bm="Walau apa jua ujian hidup yang mendatang, saya berharap kita akan sentiasa kekal kuat, rapat dan bahagia bersama. Semoga Allah sentiasa melindungi kita, merahmati keluarga kita dengan kesihatan yang baik, kebahagiaan dan keberkatan yang berpanjangan.">
+                                No matter what life brings, I hope we will always stay strong, close and happy together. May Allah always protect us, bless our family with good health, happiness and endless blessings.
+                            </p>
+
+                            <p data-en="I love you all, always and forever. 🤍"
+                               data-bm="Saya sayang kalian semua, selamanya. 🤍">
+                                I love you all, always and forever. 🤍
+                            </p>
+
+                            <div class="letter-signoff">
+                                <div class="sig">
+                                    With love,<br>
+                                    Tiya ♡
+                                </div>
+                                <button type="button" class="close-envelope-btn" onclick="closeFamilyEnvelope(event)" data-en="Close Envelope ✕" data-bm="Tutup Sampul ✕">Close Envelope ✕</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CHILDHOOD MEMORY SPOTLIGHT BENTO CARD (sibling.jpg) -->
+    <section class="childhood-banner-band" id="childhood-spotlight">
+        <div class="childhood-banner-card">
+            <div class="childhood-photo-box">
+                <img src="sibling.jpg" alt="Me and my younger sibling when we were little"
+                     onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/sibling.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/sibling.jpg';}">
+            </div>
+
+            <div class="childhood-copy-box">
+                <span class="kicker" data-en="✦ Childhood Archive • Sibling Bond" data-bm="✦ Arkib Zaman Kecil • Ikatan Adik-Beradik">✦ Childhood Archive • Sibling Bond</span>
+                <h2>
+                    <span data-en="Growing Up" data-bm="Membesar">Growing Up</span>
+                    <em data-en="Side by Side" data-bm="Bersama Adik">Side by Side</em>
+                </h2>
+                <p data-en="A nostalgic throw-back of me and my younger sibling from our childhood days. Through every stage of growing up, having each other by our side has filled our home with endless laughter, care, and unforgettable memories."
+                   data-bm="Imbauan kenangan manis saya dan adik semasa zaman kanak-kanak. Melalui setiap fasa membesar, kehadiran satu sama lain sentiasa memenuhi rumah kami dengan gelak tawa, kasih sayang, dan memori yang tidak dapat dilupakan.">
+                    A nostalgic throw-back of me and my younger sibling from our childhood days. Through every stage of growing up, having each other by our side has filled our home with endless laughter, care, and unforgettable memories.
+                </p>
+                <a href="gallery.html" class="btn-navy-solid" data-en="Continue to Gallery →" data-bm="Teruskan ke Galeri →">Continue to Gallery →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER WITH CLEAN EDITORIAL SERIF FONT (MATCHING ALL PAGES) -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div style="margin-top: 0.25rem; opacity: 0.75;">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        function switchLang(lang) {
+            try { localStorage.setItem('tiya_lang', lang); } catch (e) {}
+            document.getElementById('btnLangEN')?.classList.toggle('active', lang === 'EN');
+            document.getElementById('btnLangBM')?.classList.toggle('active', lang === 'BM');
+            document.querySelectorAll('[data-en][data-bm]').forEach(el => {
+                el.textContent = lang === 'BM' ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+        let savedLang = 'EN';
+        try { savedLang = localStorage.getItem('tiya_lang') || 'EN'; } catch (e) {}
+        switchLang(savedLang);
+
+        function toggleFamilyEnvelope(e) {
+            const env = document.getElementById('familyEnvelope');
+            if (!env) return;
+            const isOpen = env.classList.toggle('is-open');
+            env.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        }
+
+        function closeFamilyEnvelope(e) {
+            if (e) e.stopPropagation();
+            const env = document.getElementById('familyEnvelope');
+            if (!env) return;
+            env.classList.remove('is-open');
+            env.setAttribute('aria-expanded', 'false');
+        }
+
+        document.getElementById('familyEnvelope')?.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleFamilyEnvelope(e);
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Nur Fatiha Binti Mohamad Hassan">
+    <meta name="description" content="Education & Academic Milestones of Nur Fatiha Binti Mohamad Hassan (Tiya) — IMD 318 Personal Portfolio.">
+    <title>Tiya | Education</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="education-page">
+
+    <!-- 0. TOP UTILITY BAR -->
+    <div class="top-utility-strip">
+        <div class="utility-inner">
+            <div class="clock-pill">
+                <span class="clock-dot"></span>
+                <span id="liveDateTime">MON, 30TH NOV 2026 • 10:32:00 PM</span>
+            </div>
+
+            <div class="lang-toggle">
+                <button type="button" id="btnLangEN" class="active" onclick="switchLang('EN')">EN</button>
+                <button type="button" id="btnLangBM" onclick="switchLang('BM')">BM</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. TOP PILL NAVIGATION BAR -->
+    <div class="pill-nav-wrapper">
+        <nav class="bento-pill-navbar" aria-label="Primary Portfolio Navigation">
+            <a href="index.html" class="home-circle-btn" title="Home">⌂</a>
+
+            <div class="pill-nav-links">
+                <a href="about.html" class="pill-nav-item">
+                    <strong data-en="About Me" data-bm="Tentang Saya">About Me</strong>
+                    <span>Nur Fatiha</span>
+                </a>
+                <a href="#institution-logos" class="pill-nav-item">
+                    <strong data-en="Institution Logos" data-bm="Logo Institusi">Institution Logos</strong>
+                    <span>4 Crests</span>
+                </a>
+                <a href="#education-table" class="pill-nav-item active">
+                    <strong data-en="Education Table" data-bm="Jadual Pendidikan">Education Table</strong>
+                    <span>4 Institutions</span>
+                </a>
+                <a href="#journey-map" class="pill-nav-item">
+                    <strong data-en="Journey Map" data-bm="Peta Lokasi">Journey Map</strong>
+                    <span>Johor Route</span>
+                </a>
+                <a href="#graduation-video" class="pill-nav-item">
+                    <strong data-en="Graduation Video" data-bm="Video Graduasi">Graduation Video</strong>
+                    <span>media/study.mp4</span>
+                </a>
+                <a href="experience.html" class="pill-nav-item">
+                    <strong data-en="Experience" data-bm="Pengalaman">Experience</strong>
+                    <span>Next Chapter →</span>
+                </a>
+            </div>
+
+            <form class="pill-search-form" onsubmit="searchPortfolio(event)">
+                <input type="text" id="portfolioSearchInput" placeholder="Search...">
+                <button type="submit" aria-label="Search">🔍</button>
+            </form>
+        </nav>
+    </div>
+
+    <!-- 2. BENTO HERO SHOWCASE -->
+    <section class="edu-bento-hero">
+        <div class="bento-hero-shell">
+            <div class="bento-banner-visual">
+                <img class="hero-bg-photo" src="background.jpg" alt="Nur Fatiha Academic Portrait"
+                     onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='images/background.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='media/background.jpg';}">
+                <div class="bento-banner-overlay"></div>
+
+                <div class="banner-title-group">
+                    <span class="kicker" data-en="✦ ACADEMIC PORTFOLIO • JOHOR" data-bm="✦ PORTFOLIO AKADEMIK • JOHOR">✦ ACADEMIC PORTFOLIO • JOHOR</span>
+                    <h1>
+                        <span data-en="Education &" data-bm="Pendidikan &">Education &amp;</span>
+                        <em data-en="Academic Milestones" data-bm="Pencapaian Akademik">Academic Milestones</em>
+                    </h1>
+                </div>
+
+                <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer" class="banner-floating-pill" title="Visit UiTM Cawangan Johor Official Website">
+                    <img src="logo uitm.png" alt="UiTM Logo"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo uitm.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo uitm.png';}">
+                    <div>
+                        <strong>UiTM Cawangan Johor, Kampus Segamat ↗</strong>
+                        <span>Diploma in Information Management (IM110)</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="bento-banner-footer">
+                <!-- 4 Circular School Logos -->
+                <div class="circle-logos-strip">
+                    <div class="circle-logo-node" title="SK Taman Daya 3">
+                        <img src="logo sktd3.png" alt="SK Taman Daya 3"
+                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo sktd3.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo sktd3.png';}">
+                    </div>
+                    <div class="circle-logo-node" title="SMK Tun Fatimah Hashim">
+                        <img src="smktfh.png" alt="SMK Tun Fatimah Hashim"
+                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/smktfh.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/smktfh.png';}">
+                    </div>
+                    <div class="circle-logo-node" title="SM Teknik Johor Bahru">
+                        <img src="logo smtjb.jpg" alt="SM Teknik Johor Bahru"
+                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo smtjb.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo smtjb.jpg';}">
+                    </div>
+                    <div class="circle-logo-node" title="UiTM Kampus Segamat">
+                        <img src="logo uitm.png" alt="UiTM"
+                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo uitm.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo uitm.png';}">
+                    </div>
+                </div>
+
+                <div class="bento-intro-copy">
+                    <h2 data-en="Nur Fatiha's Learning Path" data-bm="Perjalanan Ilmu Nur Fatiha">Nur Fatiha's Learning Path</h2>
+                    <p data-en="From primary school in Taman Daya, Johor Bahru to pursuing higher education at UiTM Kampus Segamat, each institution has shaped my discipline, curiosity, and academic excellence."
+                       data-bm="Bermula dari sekolah rendah di Taman Daya, Johor Bahru hingga melanjutkan pengajian tinggi di UiTM Kampus Segamat, setiap institusi membentuk disiplin, sifat ingin tahu, dan kecemerlangan akademik saya.">
+                        From primary school in Taman Daya, Johor Bahru to pursuing higher education at UiTM Kampus Segamat, each institution has shaped my discipline, curiosity, and academic excellence.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. INSTITUTION LOGOS GALLERY & EDUCATION BACKGROUND TABLE -->
+    <section class="section-block" id="institution-logos">
+        <div class="editorial-heading">
+            <span class="kicker" data-en="OFFICIAL CRESTS & INSTITUTIONAL RECORD" data-bm="LENCANA RASMI & REKOD INSTITUSI">OFFICIAL CRESTS &amp; INSTITUTIONAL RECORD</span>
+            <h2><span data-en="Institution" data-bm="Logo">Institution</span> <em data-en="Logos & Education" data-bm="Institusi & Pendidikan">Logos &amp; Education</em></h2>
+            <p data-en="Official emblems and structured chronological overview of my four educational institutions across Johor, Malaysia."
+               data-bm="Lencana rasmi dan ringkasan kronologi teratur bagi empat institusi pendidikan saya di negeri Johor, Malaysia.">
+                Official emblems and structured chronological overview of my four educational institutions across Johor, Malaysia.
+            </p>
+        </div>
+
+        <!-- 4 Institution Logos Showcase Cards -->
+        <div class="logos-showcase-grid">
+            <a href="http://sktd3pg.blogspot.com/" target="_blank" rel="noopener noreferrer" class="logo-showcase-card" title="Visit SK Taman Daya 3 Website">
+                <div class="logo-showcase-img-box">
+                    <img src="logo sktd3.png" alt="SK Taman Daya 3 Logo"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo sktd3.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo sktd3.png';}">
+                </div>
+                <strong>SK Taman Daya 3</strong>
+                <span>2013–2018 ↗</span>
+            </a>
+
+            <a href="https://linktr.ee/examsmktfh" target="_blank" rel="noopener noreferrer" class="logo-showcase-card" title="Visit SMK Tun Fatimah Hashim Portal">
+                <div class="logo-showcase-img-box">
+                    <img src="smktfh.png" alt="SMK Tun Fatimah Hashim Logo"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/smktfh.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/smktfh.png';}">
+                </div>
+                <strong>SMK Tun Fatimah Hashim</strong>
+                <span>2019–2021 ↗</span>
+            </a>
+
+            <a href="https://mytijb.edupage.org/" target="_blank" rel="noopener noreferrer" class="logo-showcase-card" title="Visit SM Teknik Johor Bahru Website">
+                <div class="logo-showcase-img-box">
+                    <img src="logo smtjb.jpg" alt="SM Teknik Johor Bahru Logo"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo smtjb.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo smtjb.jpg';}">
+                </div>
+                <strong>SM Teknik Johor Bahru</strong>
+                <span>2024–2025 ↗</span>
+            </a>
+
+            <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer" class="logo-showcase-card" title="Visit UiTM Cawangan Johor Website">
+                <div class="logo-showcase-img-box">
+                    <img src="logo uitm.png" alt="UiTM Logo"
+                         onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo uitm.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo uitm.png';}">
+                </div>
+                <strong>UiTM Kampus Segamat</strong>
+                <span>2024–Present ↗</span>
+            </a>
+        </div>
+
+        <!-- Education Background Table -->
+        <div class="table-card-wrapper" id="education-table">
+            <div class="table-responsive">
+                <table class="education-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">No.</th>
+                            <th scope="col">Logo</th>
+                            <th scope="col" data-en="Institution Name" data-bm="Nama Institusi">Institution Name</th>
+                            <th scope="col" data-en="Education Level" data-bm="Peringkat Pendidikan">Education Level</th>
+                            <th scope="col" data-en="Duration" data-bm="Tempoh">Duration</th>
+                            <th scope="col" data-en="Location" data-bm="Lokasi">Location</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Row 1: SK Taman Daya 3 -->
+                        <tr>
+                            <td class="col-no">1</td>
+                            <td>
+                                <a href="http://sktd3pg.blogspot.com/" target="_blank" rel="noopener noreferrer" title="Visit SK Taman Daya 3 Official Website">
+                                    <div class="logo-frame-cell">
+                                        <img src="logo sktd3.png" alt="Official Logo of Sekolah Kebangsaan Taman Daya 3"
+                                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo sktd3.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo sktd3.png';}">
+                                    </div>
+                                </a>
+                            </td>
+                            <td>
+                                <a href="http://sktd3pg.blogspot.com/" target="_blank" rel="noopener noreferrer" class="inst-link">
+                                    <span class="inst-name-title">Sekolah Kebangsaan Taman Daya 3</span>
+                                </a>
+                                <br>
+                                <a href="http://sktd3pg.blogspot.com/" target="_blank" rel="noopener noreferrer" class="official-site-btn">
+                                    🌐 Official Website ↗
+                                </a>
+                            </td>
+                            <td>
+                                <span class="level-pill" data-en="Primary School" data-bm="Sekolah Rendah">Primary School</span>
+                            </td>
+                            <td><span class="duration-badge">2013–2018</span></td>
+                            <td>Taman Daya, Johor Bahru, Johor</td>
+                        </tr>
+
+                        <!-- Row 2: SMK Tun Fatimah Hashim -->
+                        <tr>
+                            <td class="col-no">2</td>
+                            <td>
+                                <a href="https://linktr.ee/examsmktfh" target="_blank" rel="noopener noreferrer" title="Visit SMK Tun Fatimah Hashim Official Portal">
+                                    <div class="logo-frame-cell">
+                                        <img src="smktfh.png" alt="Official Logo of SMK Tun Fatimah Hashim"
+                                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/smktfh.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/smktfh.png';}">
+                                    </div>
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://linktr.ee/examsmktfh" target="_blank" rel="noopener noreferrer" class="inst-link">
+                                    <span class="inst-name-title">SMK Tun Fatimah Hashim</span>
+                                </a>
+                                <br>
+                                <a href="https://linktr.ee/examsmktfh" target="_blank" rel="noopener noreferrer" class="official-site-btn">
+                                    🌐 Official Portal ↗
+                                </a>
+                            </td>
+                            <td>
+                                <span class="level-pill" data-en="Secondary School" data-bm="Sekolah Menengah">Secondary School</span>
+                            </td>
+                            <td><span class="duration-badge">2019–2021</span></td>
+                            <td>Taman Daya, Johor Bahru, Johor</td>
+                        </tr>
+
+                        <!-- Row 3: Sekolah Menengah Teknik Johor Bahru -->
+                        <tr>
+                            <td class="col-no">3</td>
+                            <td>
+                                <a href="https://mytijb.edupage.org/" target="_blank" rel="noopener noreferrer" title="Visit SM Teknik Johor Bahru Official Website">
+                                    <div class="logo-frame-cell">
+                                        <img src="logo smtjb.jpg" alt="Official Logo of Sekolah Menengah Teknik Johor Bahru"
+                                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo smtjb.jpg';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo smtjb.jpg';}">
+                                    </div>
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://mytijb.edupage.org/" target="_blank" rel="noopener noreferrer" class="inst-link">
+                                    <span class="inst-name-title">Sekolah Menengah Teknik Johor Bahru</span>
+                                </a>
+                                <br>
+                                <a href="https://mytijb.edupage.org/" target="_blank" rel="noopener noreferrer" class="official-site-btn">
+                                    🌐 Official Website ↗
+                                </a>
+                            </td>
+                            <td>
+                                <span class="level-pill" data-en="Technical Secondary School" data-bm="Sekolah Menengah Teknik">Technical Secondary School</span>
+                            </td>
+                            <td><span class="duration-badge">2024–2025</span></td>
+                            <td>Susur 7, Jalan Tun Abdul Razak, Johor Bahru, Johor</td>
+                        </tr>
+
+                        <!-- Row 4: UiTM Cawangan Johor, Kampus Segamat -->
+                        <tr class="uitm-highlight-row">
+                            <td class="col-no">4</td>
+                            <td>
+                                <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer" title="Visit UiTM Cawangan Johor Official Website">
+                                    <div class="logo-frame-cell">
+                                        <img src="logo uitm.png" alt="Official Logo of Universiti Teknologi MARA (UiTM)"
+                                             onerror="if(this.dataset.t==='1'){this.dataset.t='2';this.src='media/logo uitm.png';}else if(!this.dataset.t){this.dataset.t='1';this.src='images/logo uitm.png';}">
+                                    </div>
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer" class="inst-link">
+                                    <span class="inst-name-title">Universiti Teknologi MARA (UiTM), Cawangan Johor, Kampus Segamat</span>
+                                </a>
+                                <br>
+                                <a href="https://johor.uitm.edu.my/" target="_blank" rel="noopener noreferrer" class="official-site-btn">
+                                    🌐 Official Website ↗
+                                </a>
+                                <div class="uitm-extra-box">
+                                    <p><strong>Programme:</strong> Diploma in Information Management</p>
+                                    <p><strong>Programme Code:</strong> IM110</p>
+                                    <p class="no-bottom-margin"><strong>Academic Achievements:</strong> Dean's List Semester 1, Semester 2, Semester 3 and Semester 4.</p>
+                                </div>
+                            </td>
+                            <td>
+                                <span class="level-pill higher-ed" data-en="Higher Education" data-bm="Pengajian Tinggi">Higher Education</span>
+                            </td>
+                            <td><span class="duration-badge">2024–Present</span></td>
+                            <td>KM 12, Jalan Muar, Segamat, Johor</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Academic Achievements Badge Bar Under UiTM -->
+            <div class="achievements-bento">
+                <div class="ach-intro">
+                    <h3>UiTM Academic Achievements (IM110)</h3>
+                    <p>Consistent Dean's List Award Recipient — Universiti Teknologi MARA, Kampus Segamat</p>
+                </div>
+
+                <div class="deans-badges-grid">
+                    <span class="dean-badge">🏅 Dean's List – Semester 1</span>
+                    <span class="dean-badge">🏅 Dean's List – Semester 2</span>
+                    <span class="dean-badge">🏅 Dean's List – Semester 3</span>
+                    <span class="dean-badge">🏅 Dean's List – Semester 4</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. EDUCATION LOCATION MAP -->
+    <section class="section-block" id="journey-map">
+        <div class="editorial-heading">
+            <span class="kicker" data-en="GEOGRAPHIC FOOTPRINT" data-bm="JEJAK LOKASI">GEOGRAPHIC FOOTPRINT</span>
+            <h2><span data-en="My Educational" data-bm="Peta Perjalanan">My Educational</span> <em data-en="Journey Map" data-bm="Pendidikan Saya">Journey Map</em></h2>
+            <p data-en="This interactive map represents my educational journey in Johor—spanning from my school years in Johor Bahru to my university studies at UiTM Kampus Segamat. Select any institution card below to view its exact location."
+               data-bm="Peta interaktif ini memaparkan perjalanan pendidikan saya di negeri Johor—bermula dari alam persekolahan di Johor Bahru hingga pengajian universiti di UiTM Kampus Segamat. Pilih mana-mana kad institusi di bawah untuk melihat lokasi sebenar.">
+                This interactive map represents my educational journey in Johor—spanning from my school years in Johor Bahru to my university studies at UiTM Kampus Segamat. Select any institution card below to view its exact location.
+            </p>
+        </div>
+
+        <div class="map-bento-shell">
+            <div class="map-selector-grid">
+                <button type="button" class="map-station-card active" onclick="selectGoogleMapLocation('Sekolah Kebangsaan Taman Daya 3, Johor Bahru', this)">
+                    <span class="st-num">01 • Primary</span>
+                    <strong>SK Taman Daya 3</strong>
+                    <small>Taman Daya, Johor Bahru</small>
+                </button>
+
+                <button type="button" class="map-station-card" onclick="selectGoogleMapLocation('SMK Tun Fatimah Hashim, Taman Daya, Johor Bahru', this)">
+                    <span class="st-num">02 • Secondary</span>
+                    <strong>SMK Tun Fatimah Hashim</strong>
+                    <small>Taman Daya, Johor Bahru</small>
+                </button>
+
+                <button type="button" class="map-station-card" onclick="selectGoogleMapLocation('Sekolah Menengah Teknik Johor Bahru', this)">
+                    <span class="st-num">03 • Technical</span>
+                    <strong>SM Teknik Johor Bahru</strong>
+                    <small>Jalan Tun Abdul Razak, JB</small>
+                </button>
+
+                <button type="button" class="map-station-card" onclick="selectGoogleMapLocation('UiTM Cawangan Johor Kampus Segamat', this)">
+                    <span class="st-num">04 • University</span>
+                    <strong>UiTM Kampus Segamat</strong>
+                    <small>KM 12, Jalan Muar, Segamat</small>
+                </button>
+            </div>
+
+            <div class="google-map-frame-wrap">
+                <iframe
+                    id="johorGoogleMapFrame"
+                    title="My Educational Journey Map in Johor"
+                    src="https://maps.google.com/maps?q=Sekolah%20Kebangsaan%20Taman%20Daya%203%2C%20Johor%20Bahru&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. EDUCATIONAL MEDIA – GRADUATION VIDEO -->
+    <section class="section-block" id="graduation-video">
+        <div class="editorial-heading">
+            <span class="kicker" data-en="EDUCATIONAL MEDIA ARCHIVE" data-bm="ARKIB MEDIA PENDIDIKAN">EDUCATIONAL MEDIA ARCHIVE</span>
+            <h2><span data-en="A Memory to Remember –" data-bm="Kenangan Terindah –">A Memory to Remember –</span> <em data-en="My Highschool people" data-bm="Rakan Sekolah Menengah">My Highschool people</em></h2>
+        </div>
+
+        <div class="video-showcase-card">
+            <div class="video-frame-container">
+                <video controls preload="metadata" playsinline>
+                    <source src="media/study.mp4" type="video/mp4">
+                    <source src="study.mp4" type="video/mp4">
+                    Your browser does not support the HTML5 video tag.
+                </video>
+            </div>
+
+            <div class="video-story-copy">
+                <span class="tag-pill" data-en="✦ High School Graduation Milestone" data-bm="✦ Detik Graduasi Sekolah Menengah">✦ High School Graduation Milestone</span>
+                <h3 data-en="A Memory to Remember – My Highschool people" data-bm="Kenangan Terindah – Rakan Sekolah Menengah">A Memory to Remember – My Highschool people</h3>
+                <p data-en="One of the memorable moments in my educational journey. This video captures a special chapter of my high school life, marking the end of one journey and the beginning of another."
+                   data-bm="Salah satu detik paling bermakna dalam perjalanan pendidikan saya. Video ini merakam bab istimewa kehidupan sekolah menengah saya, menandakan pengakhiran satu perjalanan dan permulaan langkah baharu.">
+                    One of the memorable moments in my educational journey. This video captures a special chapter of my high school life, marking the end of one journey and the beginning of another.
+                </p>
+
+                <div class="video-highlights-strip">
+                    <span class="video-chip">🎓 High School Chapter</span>
+                    <span class="video-chip">📍 Johor Bahru</span>
+                    <span class="video-chip">🎞️ HTML5 Video</span>
+                </div>
+
+                <div class="video-meta-note">
+                    <strong>Media File:</strong> media/study.mp4 • Click play to watch with full audio and playback controls.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. FOOTER -->
+    <footer>
+        <div class="footer-wrap">
+            <div>
+                <div class="footer-brand">Tiya's Little Space • Nur Fatiha</div>
+                <div class="footer-sitemap">
+                    <span>SITE MAP:</span>
+                    <a href="index.html">HOME</a> <span>·</span>
+                    <a href="about.html">ABOUT</a> <span>·</span>
+                    <a href="education.html">EDUCATION</a> <span>·</span>
+                    <a href="experience.html">EXPERIENCE</a> <span>·</span>
+                    <a href="family.html">FAMILY</a> <span>·</span>
+                    <a href="gallery.html">GALLERY</a> <span>·</span>
+                    <a href="contact.html">CONTACT</a>
+                </div>
+            </div>
+            <div class="footer-info">
+                <div>IMD 318 • Personal Website Project</div>
+                <div>Created: 30th November 2026 • Last Updated: 30th November 2026</div>
+                <div class="footer-copyright">&copy; 2026 Nur Fatiha Binti Mohamad Hassan</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function getOrdinalSuffix(day) {
+            if (day > 3 && day < 21) return 'TH';
+            switch (day % 10) {
+                case 1: return 'ST';
+                case 2: return 'ND';
+                case 3: return 'RD';
+                default: return 'TH';
+            }
+        }
+
+        function updateLiveClock() {
+            const el = document.getElementById('liveDateTime');
+            if (!el) return;
+            const now = new Date();
+            const days = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
+            const months = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const dayNum = now.getDate();
+            const datePart = `${days[now.getDay()]}, ${dayNum}${getOrdinalSuffix(dayNum)} ${months[now.getMonth()]} ${now.getFullYear()}`;
+            const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true });
+            el.textContent = `${datePart} • ${timePart}`;
+        }
+        setInterval(updateLiveClock, 1000);
+        updateLiveClock();
+
+        function searchPortfolio(e) {
+            e.preventDefault();
+            const q = document.getElementById('portfolioSearchInput').value.trim().toLowerCase();
+            if (!q) return;
+            if (q.includes('home') || q.includes('utama')) window.location.href = 'index.html';
+            else if (q.includes('about') || q.includes('biodata') || q.includes('tentang')) window.location.href = 'about.html';
+            else if (q.includes('edu') || q.includes('uitm') || q.includes('dean') || q.includes('sekolah')) window.location.href = 'education.html';
+            else if (q.includes('exp') || q.includes('pengalaman') || q.includes('intern')) window.location.href = 'experience.html';
+            else if (q.includes('fam') || q.includes('keluarga')) window.location.href = 'family.html';
+            else if (q.includes('gal') || q.includes('gambar') || q.includes('photo')) window.location.href = 'gallery.html';
+            else if (q.includes('con') || q.includes('hubungi') || q.includes('email')) window.location.href = 'contact.html';
+            else if (window.find) window.find(q);
+        }
+
+        function switchLang(lang) {
+            try { localStorage.setItem('tiya_lang', lang); } catch (e) {}
+            document.getElementById('btnLangEN')?.classList.toggle('active', lang === 'EN');
+            document.getElementById('btnLangBM')?.classList.toggle('active', lang === 'BM');
+            document.querySelectorAll('[data-en][data-bm]').forEach(el => {
+                el.textContent = lang === 'BM' ? el.getAttribute('data-bm') : el.getAttribute('data-en');
+            });
+        }
+        let savedLang = 'EN';
+        try { savedLang = localStorage.getItem('tiya_lang') || 'EN'; } catch (e) {}
+        switchLang(savedLang);
+
+        function selectGoogleMapLocation(query, cardEl) {
+            document.querySelectorAll('.map-station-card').forEach(c => c.classList.remove('active'));
+            if (cardEl) cardEl.classList.add('active');
+
+            const iframe = document.getElementById('johorGoogleMapFrame');
+            if (iframe) {
+                iframe.src = `https://maps.google.com/maps?q=${encodeURIComponent(query)}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+            }
+        }
+    </script>
+
+</body>
+</html>
